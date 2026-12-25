@@ -1,1 +1,5 @@
 print("hello world")
+n = input("Nhập họ và tên: ")
+t = int(input("Nhập tuổi: "))
+print(n)
+print(t,"tuổi")
