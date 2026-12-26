@@ -1,0 +1,11 @@
+# Biến môi trường
+.env
+
+# Cache và môi trường ảo Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# File cấu hình IDE / hệ điều hành
+.vscode/
