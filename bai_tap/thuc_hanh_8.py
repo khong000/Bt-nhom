@@ -27,3 +27,15 @@ def gioi_thieu_hang_the():
     """
     print("Hạng A: phí 200.000 đồng/năm, giảm 25%")
     print("Hạng B: phí 100.000 đồng/năm, giảm 10%")
+
+    def chon_hang_the():
+        """Nhận thông tin người dùng nhập lựa chọn hạng thẻ thành viên.
+
+        Args:
+            None: Hàm không nhận tham số đầu vào.
+
+        Returns:
+            str: Hạng thẻ thành viên người dùng nhập vào (viết hoa).
+        """
+        hang = input("Nhập hạng thẻ thành viên (A hoặc B): ").strip().upper()
+        return hang
