@@ -29,17 +29,17 @@ def gioi_thieu_hang_the():
     print("Hạng A: phí 200.000 đồng/năm, giảm 25%")
     print("Hạng B: phí 100.000 đồng/năm, giảm 10%")
 
-    def chon_hang_the():
-        """Nhận thông tin người dùng nhập lựa chọn hạng thẻ thành viên.
+def chon_hang_the():
+    """Nhận thông tin người dùng nhập lựa chọn hạng thẻ thành viên.
 
-        Args:
-            None: Hàm không nhận tham số đầu vào.
+    Args:
+        None: Hàm không nhận tham số đầu vào.
 
-        Returns:
-            str: Hạng thẻ thành viên người dùng nhập vào (viết hoa).
-        """
-        hang = input("Nhập hạng thẻ thành viên (A hoặc B): ").strip().upper()
-        return hang
+    Returns:
+        str: Hạng thẻ thành viên người dùng nhập vào (viết hoa).
+    """
+    hang = input("Nhập hạng thẻ thành viên (A hoặc B): ").strip().upper()
+    return hang
 
 
 def bill_sau_khi_ap_dung_the(bill_truoc, hang):
@@ -65,3 +65,19 @@ def bill_sau_khi_ap_dung_the(bill_truoc, hang):
         bill_sau = bill_truoc
 
     return bill_sau
+
+# NHẬP THÔNG TIN
+ten = input("Nhập tên khách hàng: ")
+nam_sinh = int(input("Nhập năm sinh: "))
+so_dien_thoai = input("Nhập số điện thoại: ")
+bill_truoc = float(input("Nhập tổng bill trước khi giảm: "))
+gioi_thieu_hang_the()
+hang = chon_hang_the()
+
+# TÍNH TOÁN VÀ IN TỔNG KẾT:
+bill_sau = bill_sau_khi_ap_dung_the(bill_truoc, hang)
+
+print("_" * 46)
+thong_tin_khach_hang(ten, nam_sinh, so_dien_thoai)
+print(f"Hạng thẻ thành viên: {hang}")
+print(f"Tổng bill sau khi áp dụng thẻ: {bill_sau:,.0f} đồng")
