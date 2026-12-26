@@ -15,3 +15,15 @@ def thong_tin_khach_hang(ten, nam_sinh, so_dien_thoai):
     tuoi = datetime.now().year - nam_sinh
     print(f"Tên khách hàng: {ten} ({tuoi} tuổi)")
     print(f"Số điện thoại: {so_dien_thoai}")
+
+def gioi_thieu_hang_the():
+    """Hiển thị phí và mức giảm: hạng A 200.000 đồng/năm, giảm 25%; hạng B 100.000 đồng/năm, giảm 10%.
+
+    Args:
+        None: Hàm không nhận tham số đầu vào.
+
+    Returns:
+        None: Hàm chỉ in thông tin ra màn hình, không trả về giá trị.
+    """
+    print("Hạng A: phí 200.000 đồng/năm, giảm 25%")
+    print("Hạng B: phí 100.000 đồng/năm, giảm 10%")
