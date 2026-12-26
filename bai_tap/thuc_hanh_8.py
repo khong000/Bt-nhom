@@ -16,6 +16,7 @@ def thong_tin_khach_hang(ten, nam_sinh, so_dien_thoai):
     print(f"Tên khách hàng: {ten} ({tuoi} tuổi)")
     print(f"Số điện thoại: {so_dien_thoai}")
 
+
 def gioi_thieu_hang_the():
     """Hiển thị phí và mức giảm: hạng A 200.000 đồng/năm, giảm 25%; hạng B 100.000 đồng/năm, giảm 10%.
 
@@ -39,3 +40,28 @@ def gioi_thieu_hang_the():
         """
         hang = input("Nhập hạng thẻ thành viên (A hoặc B): ").strip().upper()
         return hang
+
+
+def bill_sau_khi_ap_dung_the(bill_truoc, hang):
+    """Tính và trả về tổng bill sau khi áp dụng thẻ thành viên.
+
+    Args:
+        bill_truoc (float): Tổng bill trước khi áp dụng thẻ thành viên.
+        hang (str): Hạng thẻ của khách hàng:
+            - A: 200k / 1 năm, giảm 25% mỗi hóa đơn.
+            - B: 100k / 1 năm, giảm 10% mỗi hóa đơn.
+
+    Returns:
+        float: Tổng bill sau khi áp dụng thẻ thành viên.
+    """
+    hang = hang.strip().upper()
+
+    if hang == "A":
+        bill_sau = bill_truoc * (1 - 0.25)
+    elif hang == "B":
+        bill_sau = bill_truoc * (1 - 0.10)
+    else:
+        print(f"Hạng thẻ '{hang}' không hợp lệ. Không áp dụng giảm giá.")
+        bill_sau = bill_truoc
+
+    return bill_sau
